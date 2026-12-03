@@ -4,7 +4,7 @@ This repository collects questions, bug reports and ideas for two editor extensi
 
 | Extension | What it does |
 |---|---|
-| **XPT and Dataset-JSON Viewer** (`yanmingyu92.xpt-dataset-json-viewer`) | Opens SAS transport (XPT) and CDISC Dataset-JSON files in the editor as a grid you can filter and sort, and checks them against a Define-XML in the same folder and against the project's own ADaM and SDTM cross-domain rules. The checks are an aid to review, not the CDISC conformance rules, and do not replace a conformance validator. It reads datasets and does not edit them. |
+| **XPT and Dataset-JSON Viewer** (`yanmingyu92.xpt-dataset-json-viewer`) | Opens SAS transport (XPT) and CDISC Dataset-JSON files in the editor as a grid you can filter and sort, and checks them against a Define-XML in the same folder and against the project's own ADaM and SDTM cross-domain rules. The checks are an aid to review, not the CDISC conformance rules, and do not replace a conformance validator. |
 | **Statistical Program Navigator** (`yanmingyu92.statistical-program-navigator`) | Reads programs written in the SAS language (`.sas` files) without running them: highlighting, diagnostics, outline, go to definition, macro expansion preview and dataset lineage across programs. Static analysis only: the preview expands only what is constant, and macros defined outside the workspace are reported as not defined. |
 
 ## How to give feedback
